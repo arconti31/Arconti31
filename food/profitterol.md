@@ -1,5 +1,5 @@
 ---
-nome: "Profitterol al cioccolato bianco"
+nome: "Profitterol al cioccolato "
 category: "Dolci"
 prezzo: "6.00"
 descrizione: "Tre palline di bignè ripieni alla crema."
@@ -11,7 +11,7 @@ allergeni:
   - "Latte"
 tags:
   - "Novità"
-disponibile: false
+disponibile: true
 order: 0
 category_slug: "dolci"
 ---
