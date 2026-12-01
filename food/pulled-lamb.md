@@ -13,4 +13,5 @@ tags:
 disponibile: true
 order: 0
 category_slug: "hamburger-fassona"
+immagine_avatar: "https://res.cloudinary.com/ducwseofw/image/upload/v1796138741/arconti31/inbqr13ne0jgxtuj5jwk.jpg"
 ---
