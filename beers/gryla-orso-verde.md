@@ -6,7 +6,7 @@ descrizione: "Dopplebock\nBirra a bassa fermentazione color mogano/tonaca di fra
 immagine_avatar: "https://res.cloudinary.com/ducwseofw/image/upload/v1795820295/arconti31/u9kx8dz6aeegdvxhwfjz.jpg"
 formato: "0,4 l"
 gradazione: "8,5%"
-disponibile: true
+disponibile: false
 order: 0
 sezione_slug: "birre-artigianali"
 ---
