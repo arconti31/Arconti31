@@ -441,15 +441,15 @@
       "_filename": "fever-orso-verde.md"
     },
     {
-      "nome": "Yaki - Birra dell’Eremo",
+      "nome": "Don’t be Gloomy - Wild Raccoon",
       "sezione": "Birre artigianali alla spina a rotazione",
       "sezione_slug": "birre-artigianali",
       "prezzo": "6.50",
-      "descrizione": " DDH IPA (sabro e mosaic i luppoli): naso tropicale esplosivo con tanto cocco, maracuja, scorza di cedro, mandarancio, ananas. Tutto potente e nitido, privo di qualsivoglia rumore olfattivo. In bocca è piena ma non grassa (Vermont il lievito, avena e frumento maltato i cereali in più), la corsa gustativa è ben registrata, spigliata, con acidità, dolcezza e amaro a passeggiare mano nella mano. 6° alc.",
-      "immagine_avatar": "https://res.cloudinary.com/ducwseofw/image/upload/v1774642772/arconti31/bca69azlmblyiijx8nlg.webp",
+      "descrizione": "ENGLISH IPA collaborativa (ABV 5,6%, IBU 48) tra Wild Raccoon e Marble Beers, prodotta a Udine. Di color ambrato intenso, ricorda \"una sera inglese\" con schiuma bianca leggera e persistente.\nL’aroma apre con marmellata d'arance e fragole, proseguendo su note di biscotto, zucchero bruciato e tabacco, in un equilibrio tra dolcezza maltata e amarore deciso. Il sorso è morbido ma complesso, evocativo e pieno di sfumature degustative che richiamano un “viaggio discreto in una città segreta” ",
+      "immagine_avatar": "https://res.cloudinary.com/ducwseofw/image/upload/v1796758935/arconti31/rji9kzkfe2lswx4hnwam.jpg",
       "formato": "0,4 l  ",
-      "gradazione": "6,5% ",
-      "disponibile": false,
+      "gradazione": "6 %",
+      "disponibile": true,
       "order": 0,
       "_filename": "fionda-due-tocchi.md"
     },
@@ -2358,15 +2358,15 @@
         "_filename": "fever-orso-verde.md"
       },
       {
-        "nome": "Yaki - Birra dell’Eremo",
+        "nome": "Don’t be Gloomy - Wild Raccoon",
         "sezione": "Birre artigianali alla spina a rotazione",
         "sezione_slug": "birre-artigianali",
         "prezzo": "6.50",
-        "descrizione": " DDH IPA (sabro e mosaic i luppoli): naso tropicale esplosivo con tanto cocco, maracuja, scorza di cedro, mandarancio, ananas. Tutto potente e nitido, privo di qualsivoglia rumore olfattivo. In bocca è piena ma non grassa (Vermont il lievito, avena e frumento maltato i cereali in più), la corsa gustativa è ben registrata, spigliata, con acidità, dolcezza e amaro a passeggiare mano nella mano. 6° alc.",
-        "immagine_avatar": "https://res.cloudinary.com/ducwseofw/image/upload/v1774642772/arconti31/bca69azlmblyiijx8nlg.webp",
+        "descrizione": "ENGLISH IPA collaborativa (ABV 5,6%, IBU 48) tra Wild Raccoon e Marble Beers, prodotta a Udine. Di color ambrato intenso, ricorda \"una sera inglese\" con schiuma bianca leggera e persistente.\nL’aroma apre con marmellata d'arance e fragole, proseguendo su note di biscotto, zucchero bruciato e tabacco, in un equilibrio tra dolcezza maltata e amarore deciso. Il sorso è morbido ma complesso, evocativo e pieno di sfumature degustative che richiamano un “viaggio discreto in una città segreta” ",
+        "immagine_avatar": "https://res.cloudinary.com/ducwseofw/image/upload/v1796758935/arconti31/rji9kzkfe2lswx4hnwam.jpg",
         "formato": "0,4 l  ",
-        "gradazione": "6,5% ",
-        "disponibile": false,
+        "gradazione": "6 %",
+        "disponibile": true,
         "order": 0,
         "_filename": "fionda-due-tocchi.md"
       },
