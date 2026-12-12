@@ -1580,14 +1580,14 @@
       "_filename": "verguenza-lab.md"
     },
     {
-      "nome": "Verguenza - Menaresta ",
+      "nome": "Verguenza XMAS-  Menaresta ",
       "sezione": "Birre artigianali alla spina a rotazione",
       "prezzo": "7.00",
-      "descrizione": "Double IPA \ndal colore ambrato, intensamente luppolata con una miscela di luppoli americani. Ricca e avvolgente, al naso ed al palato le note sono amare e secche, caratterizzate da sentori agrumati, di resina e frutta tropicale.",
-      "immagine_avatar": "https://res.cloudinary.com/ducwseofw/image/upload/v1780435341/arconti31/wx6t36fr8jgswdfukqg5.png",
+      "descrizione": "Double IPA di Natale.\nBirra ambrata in stile Imperial Ipa, con impiego massiccio di luppoli speciali, ricercati e ogni anno diversi: affianca La Verguenza in dicembre.\n\n \n\nNon cambi neanche per le feste natalizie? Sempre la stessa double IPA ma ancora più secca e amara? Vergogna! …E cosa sento?!… È un regalo?… Una sorpresa diversa ogni anno?… Ma vai a lavorare in fabbrica! Cambiano i luppoli, cambiano i malti, cambia la ricetta e gli ingredienti, ma Verguenza xmas rimane… il lieto evento di fine anno! Hoppy Christmas!",
+      "immagine_avatar": "https://res.cloudinary.com/ducwseofw/image/upload/v1797107067/arconti31/nyvfobidstvmpvioe4rh.jpg",
       "formato": "0,4 l ",
-      "gradazione": "7,5 %",
-      "disponibile": false,
+      "gradazione": "8,5 %",
+      "disponibile": true,
       "order": 0,
       "sezione_slug": "birre-artigianali",
       "_filename": "verguenza-menaresta.md"
@@ -3395,14 +3395,14 @@
         "_filename": "verguenza-lab.md"
       },
       {
-        "nome": "Verguenza - Menaresta ",
+        "nome": "Verguenza XMAS-  Menaresta ",
         "sezione": "Birre artigianali alla spina a rotazione",
         "prezzo": "7.00",
-        "descrizione": "Double IPA \ndal colore ambrato, intensamente luppolata con una miscela di luppoli americani. Ricca e avvolgente, al naso ed al palato le note sono amare e secche, caratterizzate da sentori agrumati, di resina e frutta tropicale.",
-        "immagine_avatar": "https://res.cloudinary.com/ducwseofw/image/upload/v1780435341/arconti31/wx6t36fr8jgswdfukqg5.png",
+        "descrizione": "Double IPA di Natale.\nBirra ambrata in stile Imperial Ipa, con impiego massiccio di luppoli speciali, ricercati e ogni anno diversi: affianca La Verguenza in dicembre.\n\n \n\nNon cambi neanche per le feste natalizie? Sempre la stessa double IPA ma ancora più secca e amara? Vergogna! …E cosa sento?!… È un regalo?… Una sorpresa diversa ogni anno?… Ma vai a lavorare in fabbrica! Cambiano i luppoli, cambiano i malti, cambia la ricetta e gli ingredienti, ma Verguenza xmas rimane… il lieto evento di fine anno! Hoppy Christmas!",
+        "immagine_avatar": "https://res.cloudinary.com/ducwseofw/image/upload/v1797107067/arconti31/nyvfobidstvmpvioe4rh.jpg",
         "formato": "0,4 l ",
-        "gradazione": "7,5 %",
-        "disponibile": false,
+        "gradazione": "8,5 %",
+        "disponibile": true,
         "order": 0,
         "sezione_slug": "birre-artigianali",
         "_filename": "verguenza-menaresta.md"
