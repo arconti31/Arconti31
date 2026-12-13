@@ -788,6 +788,17 @@
       "_filename": "la-pipa-menaresta-gluten-free.md"
     },
     {
+      "nome": "La Verguenza XMAS - Menaresta",
+      "sezione": "Birre artigianali alla spina a rotazione",
+      "prezzo": "7.00",
+      "formato": "0,4",
+      "gradazione": "8,5",
+      "disponibile": true,
+      "order": 0,
+      "sezione_slug": "birre-artigianali",
+      "_filename": "la-verguenza-xmas-menaresta.md"
+    },
+    {
       "nome": "La15 - Orso Verde ",
       "sezione": "Birre artigianali alla spina a rotazione",
       "prezzo": "6.50",
@@ -2665,6 +2676,17 @@
         "disponibile": false,
         "order": 0,
         "_filename": "la-grigna-lariano.md"
+      },
+      {
+        "nome": "La Verguenza XMAS - Menaresta",
+        "sezione": "Birre artigianali alla spina a rotazione",
+        "prezzo": "7.00",
+        "formato": "0,4",
+        "gradazione": "8,5",
+        "disponibile": true,
+        "order": 0,
+        "sezione_slug": "birre-artigianali",
+        "_filename": "la-verguenza-xmas-menaresta.md"
       },
       {
         "nome": "La15 - Orso Verde ",
