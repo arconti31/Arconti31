@@ -6,7 +6,7 @@ descrizione: "scottish ale \nAmbrata robusta e con punta di cannella. \nNote deg
 immagine_avatar: "https://res.cloudinary.com/ducwseofw/image/upload/v1796421575/arconti31/wxarm2i9yzcfsfckyfa5.webp"
 formato: "0,4 l "
 gradazione: "7,5% "
-disponibile: true
+disponibile: false
 order: 0
 sezione_slug: "birre-artigianali"
 ---
