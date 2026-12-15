@@ -6,7 +6,7 @@ descrizione: "Double IPA di Natale.\nBirra ambrata in stile Imperial Ipa, con im
 immagine_avatar: "https://res.cloudinary.com/ducwseofw/image/upload/v1797107067/arconti31/nyvfobidstvmpvioe4rh.jpg"
 formato: "0,4 l "
 gradazione: "8,5 %"
-disponibile: true
+disponibile: false
 order: 0
 sezione_slug: "birre-artigianali"
 ---
