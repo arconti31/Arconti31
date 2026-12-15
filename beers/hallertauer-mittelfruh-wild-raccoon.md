@@ -8,4 +8,5 @@ gradazione: "4,8% "
 disponibile: true
 order: 0
 sezione_slug: "birre-artigianali"
+immagine_avatar: "https://res.cloudinary.com/ducwseofw/image/upload/v1797377821/arconti31/krgguv8yowonxzduqbpo.jpg"
 ---
