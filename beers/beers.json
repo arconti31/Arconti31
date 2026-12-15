@@ -1204,6 +1204,18 @@
       "_filename": "re-elle.md"
     },
     {
+      "nome": "READ IT SLOWLY - Wild Raccoon",
+      "sezione": "Birre artigianali alla spina a rotazione",
+      "prezzo": "7.00",
+      "descrizione": "NEIPA ",
+      "formato": "0,4 l ",
+      "gradazione": "5,3 %",
+      "disponibile": true,
+      "order": 0,
+      "sezione_slug": "birre-artigianali",
+      "_filename": "read-it-slowly-wild-raccoon.md"
+    },
+    {
       "nome": "Rebelde - Orso Verde",
       "sezione": "Birre artigianali alla spina a rotazione",
       "prezzo": "6.50",
@@ -3056,6 +3068,18 @@
         "sezione_slug": "birre-artigianali",
         "immagine_avatar": "https://res.cloudinary.com/ducwseofw/image/upload/v1787598402/arconti31/vh2kdjxrqy3xbzh93wat.jpg",
         "_filename": "punto-g-birrone.md"
+      },
+      {
+        "nome": "READ IT SLOWLY - Wild Raccoon",
+        "sezione": "Birre artigianali alla spina a rotazione",
+        "prezzo": "7.00",
+        "descrizione": "NEIPA ",
+        "formato": "0,4 l ",
+        "gradazione": "5,3 %",
+        "disponibile": true,
+        "order": 0,
+        "sezione_slug": "birre-artigianali",
+        "_filename": "read-it-slowly-wild-raccoon.md"
       },
       {
         "nome": "Rebelde - Orso Verde",
