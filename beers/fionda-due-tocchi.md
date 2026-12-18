@@ -7,6 +7,6 @@ descrizione: "ENGLISH IPA collaborativa (ABV 5,6%, IBU 48) tra Wild Raccoon e 
 immagine_avatar: "https://res.cloudinary.com/ducwseofw/image/upload/v1796758935/arconti31/rji9kzkfe2lswx4hnwam.jpg"
 formato: "0,4 l  "
 gradazione: "6 %"
-disponibile: true
+disponibile: false
 order: 0
 ---
