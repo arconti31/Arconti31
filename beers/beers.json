@@ -1906,7 +1906,7 @@
     },
     {
       "nome": "Giasa Blanche - Railroad",
-      "sezione": "Birre alla spina",
+      "sezione": "Birre artigianali alla spina a rotazione",
       "prezzo": "6.00",
       "descrizione": "Velata e chiara, note agrumate e speziate",
       "immagine_copertina": "https://res.cloudinary.com/ducwseofw/image/upload/v1765570142/arconti31/wtykjcmurn7wlqy6kana.jpg",
@@ -1915,7 +1915,7 @@
       "gradazione": "4,3%",
       "disponibile": true,
       "order": 16,
-      "sezione_slug": "birre-alla-spina",
+      "sezione_slug": "birre-artigianali",
       "_filename": "giasa-blanche-railroad.md"
     },
     {
@@ -3722,6 +3722,20 @@
         "_filename": "zona-cesarini-toccalmatto.md"
       },
       {
+        "nome": "Giasa Blanche - Railroad",
+        "sezione": "Birre artigianali alla spina a rotazione",
+        "prezzo": "6.00",
+        "descrizione": "Velata e chiara, note agrumate e speziate",
+        "immagine_copertina": "https://res.cloudinary.com/ducwseofw/image/upload/v1765570142/arconti31/wtykjcmurn7wlqy6kana.jpg",
+        "immagine_avatar": "https://res.cloudinary.com/ducwseofw/image/upload/v1765570236/arconti31/tln3iqyxrmxdzylhxove.jpg",
+        "formato": "0,4L",
+        "gradazione": "4,3%",
+        "disponibile": true,
+        "order": 16,
+        "sezione_slug": "birre-artigianali",
+        "_filename": "giasa-blanche-railroad.md"
+      },
+      {
         "nome": "Backdoor - OrsoVerde (BITTER)",
         "sezione": "Birre artigianali alla spina a rotazione",
         "sezione_slug": "birre-artigianali",
@@ -4121,20 +4135,6 @@
         "disponibile": true,
         "order": 12,
         "_filename": "leffe-rouge.md"
-      },
-      {
-        "nome": "Giasa Blanche - Railroad",
-        "sezione": "Birre alla spina",
-        "prezzo": "6.00",
-        "descrizione": "Velata e chiara, note agrumate e speziate",
-        "immagine_copertina": "https://res.cloudinary.com/ducwseofw/image/upload/v1765570142/arconti31/wtykjcmurn7wlqy6kana.jpg",
-        "immagine_avatar": "https://res.cloudinary.com/ducwseofw/image/upload/v1765570236/arconti31/tln3iqyxrmxdzylhxove.jpg",
-        "formato": "0,4L",
-        "gradazione": "4,3%",
-        "disponibile": true,
-        "order": 16,
-        "sezione_slug": "birre-alla-spina",
-        "_filename": "giasa-blanche-railroad.md"
       },
       {
         "nome": "Bjorne",
