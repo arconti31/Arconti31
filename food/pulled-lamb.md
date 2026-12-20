@@ -1,8 +1,8 @@
 ---
-nome: "Pulled Lamb "
+nome: "PulledDeer "
 category: "Hamburger Fassona e Street food"
 prezzo: "16.00"
-descrizione: "Una farcitura di spalla di agnello marinata e speziata (CBT 6 ore, cavolo viola e salsa bbq.\nContorno di patatine fritte. 🍟 \n€1 🍽️ "
+descrizione: "Una farcitura di spalla di cervo marinata e speziata (CBT 6 ore, cavolo viola e salsa bbq.\nContorno di patatine fritte. 🍟 \n€1 🍽️ "
 allergeni:
   - "Glutine"
   - "Soia"
