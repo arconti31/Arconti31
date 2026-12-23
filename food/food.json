@@ -63,7 +63,7 @@
       "tags": [
         "Novità"
       ],
-      "disponibile": true,
+      "disponibile": false,
       "order": 0,
       "category_slug": "dolci",
       "descrizione": "Crostata fatta rigorosamente in casa, soffice con crostata e marmellata di ciliegie… da provare!!!!!!",
@@ -2063,7 +2063,7 @@
         "tags": [
           "Novità"
         ],
-        "disponibile": true,
+        "disponibile": false,
         "order": 0,
         "category_slug": "dolci",
         "descrizione": "Crostata fatta rigorosamente in casa, soffice con crostata e marmellata di ciliegie… da provare!!!!!!",
