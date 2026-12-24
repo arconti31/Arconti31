@@ -1064,6 +1064,18 @@
       "_filename": "nebbiafog-granda-pils.md"
     },
     {
+      "nome": "Nelaon Sauvin- Wild Raccoon",
+      "sezione": "Birre artigianali alla spina a rotazione",
+      "prezzo": "7.00",
+      "descrizione": "New Zealand",
+      "formato": "0,4 l ",
+      "gradazione": "6,5% ",
+      "disponibile": true,
+      "order": 0,
+      "sezione_slug": "birre-artigianali",
+      "_filename": "nelaon-sauvin-wild-raccoon.md"
+    },
+    {
       "nome": "New Zealand - Crak (SENZA GLUTINE) ",
       "sezione": "Birre artigianali alla spina a rotazione",
       "sezione_slug": "birre-artigianali",
@@ -2994,6 +3006,18 @@
         "order": 0,
         "sezione_slug": "birre-artigianali",
         "_filename": "nebbiafog-granda-pils.md"
+      },
+      {
+        "nome": "Nelaon Sauvin- Wild Raccoon",
+        "sezione": "Birre artigianali alla spina a rotazione",
+        "prezzo": "7.00",
+        "descrizione": "New Zealand",
+        "formato": "0,4 l ",
+        "gradazione": "6,5% ",
+        "disponibile": true,
+        "order": 0,
+        "sezione_slug": "birre-artigianali",
+        "_filename": "nelaon-sauvin-wild-raccoon.md"
       },
       {
         "nome": "New Zealand - Crak (SENZA GLUTINE) ",
