@@ -1,5 +1,5 @@
 ---
-nome: "Xmas Chouffe "
+nome: "N’ICE Xmas Chouffe "
 sezione: "Birre artigianali alla spina a rotazione"
 prezzo: "6.50"
 formato: "0,4 l "
