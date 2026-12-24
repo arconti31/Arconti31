@@ -1,5 +1,5 @@
 ---
-nome: "Nelaon Sauvin- Wild Raccoon"
+nome: "Nelson Sauvin- Wild Raccoon"
 sezione: "Birre artigianali alla spina a rotazione"
 prezzo: "7.00"
 descrizione: "New Zealand\nSecca e scorrevole, apre su note di uva bianca e uva spina, evolve in mango maturo e frutto della passione, per chiudere su un deciso tocco di pompelmo rosa. Audace e intensa, lascia il segno."
