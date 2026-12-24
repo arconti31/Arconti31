@@ -324,7 +324,7 @@
       "tipo_slug": "analcolici",
       "prezzo": "6.00",
       "descrizione": "Spumante dealcolizzato, infuso arancia, Apeol",
-      "disponibile": true,
+      "disponibile": false,
       "order": 6,
       "_filename": "spritz-analcolico.md",
       "tipo": "Analcolici"
@@ -1575,7 +1575,7 @@
         "tipo_slug": "analcolici",
         "prezzo": "6.00",
         "descrizione": "Spumante dealcolizzato, infuso arancia, Apeol",
-        "disponibile": true,
+        "disponibile": false,
         "order": 6,
         "_filename": "spritz-analcolico.md",
         "tipo": "Analcolici"
