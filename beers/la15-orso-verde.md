@@ -6,7 +6,7 @@ descrizione: "IMPERIAL MILK COFFEE CHOCOLATE STOUT | IBU 35\nNera, Complessa, St
 immagine_avatar: "https://res.cloudinary.com/ducwseofw/image/upload/v1796509870/arconti31/nc3skltcwbbc2k7zgyeb.jpg"
 formato: "0,4 l "
 gradazione: "9% "
-disponibile: true
+disponibile: false
 order: 0
 sezione_slug: "birre-artigianali"
 ---
